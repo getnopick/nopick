@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 订单、激活码、退款与隐私咨询
+    url: mailto:support@getnopick.com
+    about: 涉及付款、激活码异常、14 天无理由退款或私密信息的问题，请直接发送邮件至 support@getnopick.com。
+  - name: 自助找回激活码
+    url: https://getnopick.com/thanks.html#recover
+    about: 输入购买时填写的邮箱，系统会立即将有效的 NoPick v1 激活码重新发送至你的收件箱。

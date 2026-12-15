@@ -1,0 +1,40 @@
+name: 选词、纠错或翻译反馈
+description: 反馈拼音首选不准、漏词、英文翻译不地道、风格偏差等语言体验问题
+title: "[语言体验] "
+labels: ["typing-quality", "triage"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 拼音首选不准 / 选词体验
+        - 手残纠错或方言模糊音
+        - 漏词 / 常见表达缺失
+        - 英文翻译不地道 / 漏译 / 风格不对
+        - 中英混打异常
+    validations:
+      required: true
+  - type: textarea
+    id: input_text
+    attributes:
+      label: 输入的拼音或中文原文
+      placeholder: 例如：输入的拼音串或想翻译的中文句子（如有对话上文也可简述场景）
+    validations:
+      required: true
+  - type: textarea
+    id: actual_vs_expected
+    attributes:
+      label: 实际结果 vs 期望结果
+      placeholder: |
+        - 实际出现：
+        - 期望出现：
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: 使用场景 / 所在应用（可选）
+      placeholder: 例如：Slack 工作回复 / 口语档
+    validations:
+      required: false

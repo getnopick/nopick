@@ -1,0 +1,52 @@
+name: Bug 报告
+description: 反馈崩溃、卡顿、候选窗/浮窗定位异常、安装或权限问题
+title: "[Bug] "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢反馈！请尽量补充复现步骤与环境信息，方便我们快速定位。
+  - type: textarea
+    id: description
+    attributes:
+      label: 现象描述
+      description: 发生了什么？你期望的行为是什么？
+      placeholder: 例如：在某应用输入框里按右 ⌘ 替换英文时没有生效…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开应用：
+        2. 输入内容或操作：
+        3. 出现的问题：
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: 所在应用
+      description: 问题出现在哪个软件或网页中？（如 Safari、Terminal、Discord、Slack、VS Code 等）
+      placeholder: 例如：Discord / Terminal / Safari
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境信息
+      description: 可直接在 NoPick 应用底部点击「复制环境信息」粘贴到此处，或手动填写 NoPick 版本与 macOS 版本。
+      placeholder: |
+        - NoPick: v0.1.0
+        - macOS: 26.x
+        - 芯片: Apple Silicon
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我已确认内容与截图不包含密码、私密对话或 NoPick 激活码
+          required: true
