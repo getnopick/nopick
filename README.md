@@ -12,7 +12,7 @@ NoPick 是面向 macOS 26.0+（Apple Silicon）的原生离线双语拼音输入
 
 ## 安装方式
 
-- **直接下载公证 DMG**：前往 [getnopick.com/#install](https://getnopick.com/#install) 下载 `NoPick-0.1.0.dmg`，双击打开里面的「NoPick」按引导启用。
+- **直接下载公证 DMG**：前往 [getnopick.com/#install](https://getnopick.com/#install) 下载最新公证安装包（当前 `NoPick-0.1.1.dmg`），双击打开里面的「NoPick」按引导启用。
 - **Homebrew**：
   ```bash
   brew install --cask --no-quarantine getnopick/tap/nopick
